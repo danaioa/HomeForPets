@@ -1,0 +1,73 @@
+package model;
+
+public class Donatie {
+    private int id;
+    private String numeDonator;
+    private double suma;
+    private String dataDonatie;
+    private String tipDonatie;
+
+    public Donatie() {
+    }
+
+    public Donatie(int id, String numeDonator, double suma,
+                   String dataDonatie, String tipDonatie) {
+        this.id = id;
+        this.numeDonator = numeDonator;
+        this.suma = suma;
+        this.dataDonatie = dataDonatie;
+        this.tipDonatie = tipDonatie;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+
+    public String getNumeDonator() {
+        return numeDonator;
+    }
+
+    public void setNumeDonator(String numeDonator) {
+        this.numeDonator = numeDonator;
+    }
+
+    public double getSuma() {
+        return suma;
+    }
+
+    public void setSuma(double suma) {
+        this.suma = suma;
+    }
+
+    public String getDataDonatie() {
+        return dataDonatie;
+    }
+
+    public void setDataDonatie(String dataDonatie) {
+        this.dataDonatie = dataDonatie;
+    }
+
+    public String getTipDonatie() {
+        return tipDonatie;
+    }
+
+    public void setTipDonatie(String tipDonatie) {
+        this.tipDonatie = tipDonatie;
+    }
+
+    @Override
+    public String toString() {
+        return "Donatie{" +
+                "id=" + id +
+                ", numeDonator='" + numeDonator + '\'' +
+                ", suma=" + suma +
+                ", dataDonatie='" + dataDonatie + '\'' +
+                ", tipDonatie='" + tipDonatie + '\'' +
+                '}';
+    }
+}

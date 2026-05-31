@@ -1,0 +1,52 @@
+{
+  "2": {
+    "name": "Max",
+    "image": "src/images/animals/max.png",
+    "description": "Max is a friendly and playful Labrador who loves long walks and spending time with people. He was brought to the shelter after his previous family could no longer care for him. Max dreams of finding a warm and loving forever home."
+  },
+  "3": {
+    "name": "Bella",
+    "image": "src/images/animals/bella.png",
+    "description": "Bella is an energetic Beagle with a curious personality and a big heart. She enjoys exploring the outdoors and staying close to humans. Bella would be perfect for an active and caring family."
+  },
+  "4": {
+    "name": "Luna",
+    "image": "src/images/animals/luna.png",
+    "description": "Luna is a calm European cat rescued from the streets. At first she can be shy, but once she trusts you, she becomes extremely affectionate. She loves warm blankets, quiet places, and gentle people."
+  },
+  "5": {
+    "name": "Milo",
+    "image": "src/images/animals/milo.png",
+    "description": "Milo is a beautiful British Shorthair cat with a calm and elegant personality. His owner had to move away and sadly could not take him along. Milo enjoys peaceful environments and soft attention from caring people."
+  },
+  "6": {
+    "name": "Rex",
+    "image": "src/images/animals/rex.png",
+    "description": "Rex is a loyal and intelligent German Shepherd. He was found abandoned but still trusts people deeply. Rex is vaccinated, obedient, and would thrive in a family that can offer him safety, space, and love."
+  },
+  "7": {
+    "name": "Nala",
+    "image": "src/images/animals/nala.png",
+    "description": "Nala is a loving Siamese cat who enjoys attention and companionship. She likes following people around the house and relaxing in sunny spots. Nala is looking for a family that will spoil her with affection."
+  },
+  "8": {
+    "name": "Toby",
+    "image": "src/images/animals/toby.png",
+    "description": "Toby is a cheerful little Bichon full of energy and happiness. He was found wandering alone and brought safely to the shelter. Toby quickly bonds with people and would make a wonderful companion."
+  },
+  "9": {
+    "name": "Maya",
+    "image": "src/images/animals/maya.png",
+    "description": "Maya is a gentle Netherland Dwarf rabbit who enjoys quiet environments and soft care. She loves hay, small hiding spots, and peaceful moments. Maya needs a calm and responsible owner."
+  },
+  "10": {
+    "name": "Kiki",
+    "image": "src/images/animals/kiki.png",
+    "description": "Kiki is a colorful and social budgie who loves singing in the mornings and interacting with people. She enjoys attention and a safe environment where she can happily explore and play."
+  },
+  "11": {
+    "name": "Oscar",
+    "image": "src/images/animals/oscar.png",
+    "description": "Oscar is a tiny Syrian hamster with a playful personality. He is most active during the evening and loves running on his wheel and building little nests. Oscar is looking for a careful and loving family."
+  }
+}
