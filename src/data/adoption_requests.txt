@@ -1,3 +1,4 @@
 Animal: Max | User: dana | Status: APROBATA
 Animal: Rex | User: dana | Status: RESPINSA
 Animal: Luna | User: dana | Status: IN_ASTEPTARE
+Animal: Bella | User: dana | Status: RESPINSA

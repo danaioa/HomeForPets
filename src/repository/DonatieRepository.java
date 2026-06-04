@@ -16,13 +16,14 @@ public class DonatieRepository {
     }
 
     public void create(Donatie donatie) {
-        String sql = "INSERT INTO donatii(nume_donator, suma, data_donatie, tip_donatie) VALUES (?, ?, ?, ?)";
+        String sql = "INSERT INTO donatii(nume_donator, suma, data_donatie, tip_donatie, user_id) VALUES (?, ?, ?, ?, ?)";
 
         try (PreparedStatement statement = connection.prepareStatement(sql)) {
             statement.setString(1, donatie.getNumeDonator());
             statement.setDouble(2, donatie.getSuma());
             statement.setString(3, donatie.getDataDonatie());
             statement.setString(4, donatie.getTipDonatie());
+            statement.setInt(5, donatie.getUserId());
 
             statement.executeUpdate();
             System.out.println("Donatie salvata in baza de date.");
@@ -44,7 +45,8 @@ public class DonatieRepository {
                         resultSet.getString("nume_donator"),
                         resultSet.getDouble("suma"),
                         resultSet.getString("data_donatie"),
-                        resultSet.getString("tip_donatie")
+                        resultSet.getString("tip_donatie"),
+                        resultSet.getInt("user_id")
                 );
 
                 donatii.add(donatie);
@@ -58,14 +60,15 @@ public class DonatieRepository {
     }
 
     public void update(Donatie donatie) {
-        String sql = "UPDATE donatii SET nume_donator = ?, suma = ?, data_donatie = ?, tip_donatie = ? WHERE id = ?";
+        String sql = "UPDATE donatii SET nume_donator = ?, suma = ?, data_donatie = ?, tip_donatie = ?, user_id = ? WHERE id = ?";
 
         try (PreparedStatement statement = connection.prepareStatement(sql)) {
             statement.setString(1, donatie.getNumeDonator());
             statement.setDouble(2, donatie.getSuma());
             statement.setString(3, donatie.getDataDonatie());
             statement.setString(4, donatie.getTipDonatie());
-            statement.setInt(5, donatie.getId());
+            statement.setInt(5, donatie.getUserId());
+            statement.setInt(6, donatie.getId());
 
             statement.executeUpdate();
             System.out.println("Donatie actualizata in baza de date.");

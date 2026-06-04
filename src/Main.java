@@ -3,7 +3,7 @@ import service.*;
 import config.DatabaseConnection;
 import exception.AnimalIndisponibilException;
 import exception.EntitateNegasitaException;
-
+import interfata.Afisabil;
 import java.util.Scanner;
 
 public class Main {
@@ -257,7 +257,7 @@ public class Main {
                     System.out.print("Tip donatie: ");
                     String tipDonatie = scanner.nextLine();
 
-                    Donatie donatie = new Donatie(0, numeDonator, suma, dataDonatie, tipDonatie);
+                    Donatie donatie = new Donatie(0, numeDonator, suma, dataDonatie, tipDonatie, user.getId());
                     donatieService.adaugaDonatie(donatie);
                     break;
 
@@ -576,7 +576,11 @@ public class Main {
                     );
 
                     programareService.adaugaProgramare(programare);
-                    break;
+
+                        Afisabil afisabil = programare;
+                        afisabil.afiseazaDetalii();
+
+                        break;
 
                 case 23:
                     if (!esteAdmin(user)) {

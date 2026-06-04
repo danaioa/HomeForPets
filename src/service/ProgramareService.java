@@ -27,11 +27,19 @@ public class ProgramareService {
         }
     }
 
+    public List<Programare> getProgramariAdoptator(int adoptatorId) {
+        return programareRepository.readByAdoptatorId(adoptatorId);
+    }
+
     public void actualizeazaProgramare(Programare programare) {
         programareRepository.update(programare);
     }
 
     public void stergeProgramare(int id) {
         programareRepository.delete(id);
+    }
+
+    public boolean existaProgramare(int animalId, String data, String tip) {
+        return programareRepository.existaProgramare(animalId, data, tip);
     }
 }

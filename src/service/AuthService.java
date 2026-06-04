@@ -1,6 +1,7 @@
 package service;
 
 import config.DatabaseConnection;
+import config.Session;
 import model.Rol;
 import model.User;
 
@@ -27,12 +28,23 @@ public class AuthService {
             ResultSet resultSet = statement.executeQuery();
 
             if (resultSet.next()) {
-                return new User(
+                User user = new User(
                         resultSet.getInt("id"),
                         resultSet.getString("username"),
                         resultSet.getString("password"),
                         Rol.valueOf(resultSet.getString("rol"))
                 );
+
+                Session.userId = user.getId();
+                Session.username = user.getUsername();
+                Session.role = user.getRol().toString();
+                Session.adoptatorId = 0;
+
+                if (user.getRol() == Rol.ADOPTATOR) {
+                    incarcaAdoptatorId(user.getId());
+                }
+
+                return user;
             }
 
         } catch (SQLException e) {
@@ -40,6 +52,23 @@ public class AuthService {
         }
 
         return null;
+    }
+
+    private void incarcaAdoptatorId(int userId) {
+        String sql = "SELECT id FROM adoptatori WHERE user_id = ?";
+
+        try (PreparedStatement statement = connection.prepareStatement(sql)) {
+            statement.setInt(1, userId);
+
+            ResultSet resultSet = statement.executeQuery();
+
+            if (resultSet.next()) {
+                Session.adoptatorId = resultSet.getInt("id");
+            }
+
+        } catch (SQLException e) {
+            System.out.println("Eroare la incarcarea adoptatorului: " + e.getMessage());
+        }
     }
 
     public boolean usernameExists(String username) {

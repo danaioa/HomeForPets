@@ -6,8 +6,19 @@ public class Donatie {
     private double suma;
     private String dataDonatie;
     private String tipDonatie;
+    private int userId;
 
     public Donatie() {
+    }
+
+    public Donatie(int id, String numeDonator, double suma,
+                   String dataDonatie, String tipDonatie, int userId) {
+        this.id = id;
+        this.numeDonator = numeDonator;
+        this.suma = suma;
+        this.dataDonatie = dataDonatie;
+        this.tipDonatie = tipDonatie;
+        this.userId = userId;
     }
 
     public Donatie(int id, String numeDonator, double suma,
@@ -17,6 +28,7 @@ public class Donatie {
         this.suma = suma;
         this.dataDonatie = dataDonatie;
         this.tipDonatie = tipDonatie;
+        this.userId = 0;
     }
 
     public int getId() {
@@ -60,6 +72,14 @@ public class Donatie {
         this.tipDonatie = tipDonatie;
     }
 
+    public int getUserId() {
+        return userId;
+    }
+
+    public void setUserId(int userId) {
+        this.userId = userId;
+    }
+
     @Override
     public String toString() {
         return "Donatie{" +
@@ -68,6 +88,7 @@ public class Donatie {
                 ", suma=" + suma +
                 ", dataDonatie='" + dataDonatie + '\'' +
                 ", tipDonatie='" + tipDonatie + '\'' +
+                ", userId=" + userId +
                 '}';
     }
 }

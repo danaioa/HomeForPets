@@ -1,6 +1,9 @@
 package model;
 
-public class Programare {
+import interfata.Afisabil;
+
+public class Programare implements Afisabil {
+
     private int id;
     private Animal animal;
     private Adoptator adoptator;
@@ -26,7 +29,6 @@ public class Programare {
     public void setId(int id) {
         this.id = id;
     }
-
 
     public Animal getAnimal() {
         return animal;
@@ -58,6 +60,22 @@ public class Programare {
 
     public void setTipProgramare(String tipProgramare) {
         this.tipProgramare = tipProgramare;
+    }
+
+    @Override
+    public void afiseazaDetalii() {
+        System.out.println("===== PROGRAMARE =====");
+        System.out.println("ID: " + id);
+        System.out.println("Data: " + dataProgramare);
+        System.out.println("Tip: " + tipProgramare);
+
+        if (animal != null) {
+            System.out.println("Animal: " + animal.getNume());
+        }
+
+        if (adoptator != null) {
+            System.out.println("Adoptator: " + adoptator.getNume());
+        }
     }
 
     @Override
